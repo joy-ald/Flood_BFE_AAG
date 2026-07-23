@@ -1,0 +1,21 @@
+elevation-api/
+
+│
+├── app/
+│   ├── main.py
+│   ├── api.py
+│   ├── elevation.py
+│   ├── models.py
+│
+├── data/
+│   ├── dem.tif
+│
+├── frontend/
+│   ├── index.html
+│   ├── script.js
+│   ├── style.css
+│
+├── Dockerfile
+├── docker-compose.yml
+├── requirements.txt
+└── README.md
